@@ -1,0 +1,1602 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pachan Veda GutBalance - एसिडिटी, गैस, कब्ज़ का आयुर्वेदिक इलाज</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Noto Sans Devanagari', sans-serif;
+            background: #f5f5f0;
+            color: #333;
+            overflow-x: hidden;
+        }
+
+        /* Sticky Top Bar */
+        .top-bar {
+            background: linear-gradient(90deg, #d32f2f, #b71c1c);
+            color: white;
+            text-align: center;
+            padding: 10px 15px;
+            font-size: 14px;
+            font-weight: 600;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            animation: pulse-bg 2s infinite;
+        }
+
+        @keyframes pulse-bg {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.9; }
+        }
+
+        .top-bar span {
+            animation: blink 1s infinite;
+        }
+
+        @keyframes blink {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.5; }
+        }
+
+        /* Urgency Counter */
+        .urgency-bar {
+            background: #1a1a1a;
+            color: #4caf50;
+            text-align: center;
+            padding: 8px;
+            font-size: 13px;
+            font-weight: 500;
+        }
+
+        .urgency-bar .count {
+            color: #ff5722;
+            font-weight: 700;
+            font-size: 15px;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #1b5e20 0%, #2e7d32 50%, #388e3c 100%);
+            padding: 40px 20px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.05) 0%, transparent 70%);
+            animation: rotate 20s linear infinite;
+        }
+
+        @keyframes rotate {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .hero-badge {
+            display: inline-block;
+            background: rgba(255,255,255,0.15);
+            border: 1px solid rgba(255,255,255,0.3);
+            border-radius: 50px;
+            padding: 8px 20px;
+            color: #a5d6a7;
+            font-size: 13px;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 {
+            color: white;
+            font-size: 32px;
+            font-weight: 800;
+            line-height: 1.4;
+            margin-bottom: 15px;
+        }
+
+        .hero h1 .highlight {
+            color: #ffeb3b;
+            text-shadow: 0 0 20px rgba(255,235,59,0.5);
+        }
+
+        .hero-subtitle {
+            color: #c8e6c9;
+            font-size: 18px;
+            margin-bottom: 25px;
+            line-height: 1.6;
+        }
+
+        .hero-image-container {
+            position: relative;
+            display: inline-block;
+            margin: 20px 0;
+        }
+
+        .hero-product-img {
+            max-width: 280px;
+            width: 100%;
+            filter: drop-shadow(0 20px 40px rgba(0,0,0,0.3));
+            animation: float 3s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        .discount-badge {
+            position: absolute;
+            top: -10px;
+            right: -10px;
+            background: #ff5722;
+            color: white;
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            font-weight: 800;
+            font-size: 18px;
+            animation: pulse 1.5s infinite;
+            box-shadow: 0 4px 15px rgba(255,87,34,0.5);
+        }
+
+        .discount-badge small {
+            font-size: 10px;
+            font-weight: 400;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+        }
+
+        .hero-stats {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 30px;
+            flex-wrap: wrap;
+        }
+
+        .hero-stat {
+            text-align: center;
+            color: white;
+        }
+
+        .hero-stat .number {
+            font-size: 36px;
+            font-weight: 800;
+            color: #ffeb3b;
+        }
+
+        .hero-stat .label {
+            font-size: 13px;
+            color: #a5d6a7;
+        }
+
+        /* Trust Badges */
+        .trust-badges {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            padding: 20px;
+            background: white;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        .trust-badge {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 13px;
+            color: #555;
+        }
+
+        .trust-badge-icon {
+            width: 24px;
+            height: 24px;
+            background: #4caf50;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 14px;
+        }
+
+        /* Fear Section */
+        .fear-section {
+            background: linear-gradient(135deg, #fff3e0, #ffe0b2);
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .fear-section h2 {
+            color: #d32f2f;
+            font-size: 26px;
+            font-weight: 800;
+            margin-bottom: 25px;
+        }
+
+        .fear-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .fear-card {
+            background: white;
+            border-radius: 12px;
+            padding: 25px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+            border-left: 4px solid #d32f2f;
+        }
+
+        .fear-card .icon {
+            font-size: 36px;
+            margin-bottom: 15px;
+        }
+
+        .fear-card h3 {
+            color: #333;
+            font-size: 16px;
+            margin-bottom: 10px;
+        }
+
+        .fear-card p {
+            color: #666;
+            font-size: 14px;
+            line-height: 1.5;
+        }
+
+        .fear-warning {
+            background: #d32f2f;
+            color: white;
+            padding: 15px;
+            border-radius: 8px;
+            margin-top: 25px;
+            font-weight: 600;
+            font-size: 15px;
+        }
+
+        /* Solution Section */
+        .solution-section {
+            padding: 50px 20px;
+            text-align: center;
+            background: white;
+        }
+
+        .section-title {
+            font-size: 28px;
+            font-weight: 800;
+            color: #1b5e20;
+            margin-bottom: 10px;
+        }
+
+        .section-subtitle {
+            color: #666;
+            font-size: 16px;
+            margin-bottom: 35px;
+        }
+
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            max-width: 1000px;
+            margin: 0 auto 40px;
+        }
+
+        .benefit-card {
+            background: linear-gradient(135deg, #e8f5e9, #c8e6c9);
+            border-radius: 15px;
+            padding: 25px 20px;
+            text-align: center;
+            transition: transform 0.3s;
+        }
+
+        .benefit-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .benefit-icon {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        .benefit-card h3 {
+            color: #2e7d32;
+            font-size: 16px;
+            margin-bottom: 8px;
+        }
+
+        .benefit-card p {
+            color: #555;
+            font-size: 13px;
+        }
+
+        /* How it Works */
+        .how-works {
+            background: #f5f5f0;
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        .steps {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+            max-width: 800px;
+            margin: 30px auto;
+        }
+
+        .step {
+            flex: 1;
+            min-width: 200px;
+            max-width: 250px;
+        }
+
+        .step-number {
+            width: 50px;
+            height: 50px;
+            background: #4caf50;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            font-weight: 800;
+            margin: 0 auto 15px;
+        }
+
+        .step h3 {
+            font-size: 16px;
+            color: #333;
+            margin-bottom: 8px;
+        }
+
+        .step p {
+            font-size: 14px;
+            color: #666;
+        }
+
+        /* Testimonials */
+        .testimonials {
+            padding: 50px 20px;
+            background: linear-gradient(135deg, #1b5e20, #2e7d32);
+        }
+
+        .testimonials .section-title {
+            color: white;
+        }
+
+        .testimonials .section-subtitle {
+            color: #a5d6a7;
+        }
+
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            max-width: 1000px;
+            margin: 30px auto;
+        }
+
+        .testimonial-card {
+            background: white;
+            border-radius: 15px;
+            padding: 25px;
+            position: relative;
+        }
+
+        .testimonial-card::before {
+            content: '"';
+            position: absolute;
+            top: -10px;
+            left: 20px;
+            font-size: 60px;
+            color: #4caf50;
+            opacity: 0.3;
+            font-family: serif;
+        }
+
+        .testimonial-header {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 15px;
+        }
+
+        .testimonial-avatar {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #4caf50;
+        }
+
+        .testimonial-name {
+            font-weight: 700;
+            color: #333;
+        }
+
+        .testimonial-location {
+            font-size: 13px;
+            color: #888;
+        }
+
+        .testimonial-stars {
+            color: #ffc107;
+            font-size: 18px;
+            margin-bottom: 10px;
+        }
+
+        .testimonial-text {
+            font-size: 15px;
+            color: #444;
+            line-height: 1.6;
+        }
+
+        .testimonial-result {
+            background: #e8f5e9;
+            padding: 10px 15px;
+            border-radius: 8px;
+            margin-top: 15px;
+            font-weight: 600;
+            color: #2e7d32;
+            font-size: 14px;
+        }
+
+        /* Social Proof Banner */
+        .social-proof-banner {
+            background: white;
+            padding: 30px 20px;
+            text-align: center;
+        }
+
+        .proof-stats {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+
+        .proof-stat {
+            text-align: center;
+        }
+
+        .proof-stat .count {
+            font-size: 36px;
+            font-weight: 800;
+            color: #4caf50;
+        }
+
+        .proof-stat .label {
+            font-size: 14px;
+            color: #666;
+        }
+
+        /* Certificates */
+        .certificates {
+            padding: 40px 20px;
+            background: #f5f5f0;
+            text-align: center;
+        }
+
+        .cert-grid {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+
+        .cert-card {
+            background: white;
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+            max-width: 300px;
+        }
+
+        .cert-card img {
+            max-width: 100%;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+
+        .cert-card h4 {
+            color: #2e7d32;
+            font-size: 15px;
+        }
+
+        .cert-card p {
+            color: #666;
+            font-size: 13px;
+            margin-top: 5px;
+        }
+
+        /* Before Form Section */
+        .pre-form-section {
+            padding: 50px 20px;
+            background: linear-gradient(135deg, #fff8e1, #ffecb3);
+            text-align: center;
+        }
+
+        .pre-form-section h2 {
+            color: #d32f2f;
+            font-size: 24px;
+            font-weight: 800;
+            margin-bottom: 15px;
+        }
+
+        .price-display {
+            margin: 25px 0;
+        }
+
+        .old-price {
+            font-size: 24px;
+            color: #999;
+            text-decoration: line-through;
+        }
+
+        .new-price {
+            font-size: 48px;
+            font-weight: 800;
+            color: #d32f2f;
+        }
+
+        .save-badge {
+            display: inline-block;
+            background: #4caf50;
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 14px;
+            font-weight: 600;
+            margin-top: 10px;
+        }
+
+        .guarantee {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 20px;
+            color: #555;
+            font-size: 14px;
+        }
+
+        .guarantee-icon {
+            font-size: 24px;
+        }
+
+        /* Lead Form */
+        .lead-form-section {
+            padding: 50px 20px;
+            background: white;
+            text-align: center;
+        }
+
+        .form-container {
+            max-width: 450px;
+            margin: 0 auto;
+            background: linear-gradient(135deg, #e8f5e9, #c8e6c9);
+            border-radius: 20px;
+            padding: 35px 30px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+        }
+
+        .form-container h2 {
+            color: #1b5e20;
+            font-size: 22px;
+            font-weight: 800;
+            margin-bottom: 8px;
+        }
+
+        .form-container .form-subtitle {
+            color: #666;
+            font-size: 14px;
+            margin-bottom: 25px;
+        }
+
+        .form-group {
+            margin-bottom: 18px;
+            text-align: left;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 14px;
+            font-weight: 600;
+            color: #333;
+            margin-bottom: 6px;
+        }
+
+        .form-group input {
+            width: 100%;
+            padding: 14px 16px;
+            border: 2px solid #c8e6c9;
+            border-radius: 10px;
+            font-size: 16px;
+            font-family: 'Noto Sans Devanagari', sans-serif;
+            transition: border-color 0.3s;
+            background: white;
+        }
+
+        .form-group input:focus {
+            outline: none;
+            border-color: #4caf50;
+        }
+
+        .form-group input::placeholder {
+            color: #aaa;
+        }
+
+        .submit-btn {
+            width: 100%;
+            padding: 16px;
+            background: linear-gradient(135deg, #d32f2f, #b71c1c);
+            color: white;
+            border: none;
+            border-radius: 12px;
+            font-size: 18px;
+            font-weight: 700;
+            font-family: 'Noto Sans Devanagari', sans-serif;
+            cursor: pointer;
+            transition: transform 0.3s, box-shadow 0.3s;
+            animation: pulse-btn 2s infinite;
+        }
+
+        @keyframes pulse-btn {
+            0%, 100% { box-shadow: 0 4px 15px rgba(211,47,47,0.4); }
+            50% { box-shadow: 0 8px 25px rgba(211,47,47,0.6); }
+        }
+
+        .submit-btn:hover {
+            transform: scale(1.02);
+        }
+
+        .form-trust {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            margin-top: 15px;
+            font-size: 12px;
+            color: #888;
+        }
+
+        .form-trust svg {
+            width: 16px;
+            height: 16px;
+        }
+
+        .limited-offer {
+            background: #fff3e0;
+            border: 2px dashed #ff9800;
+            border-radius: 10px;
+            padding: 12px;
+            margin-top: 20px;
+            font-size: 14px;
+            color: #e65100;
+            font-weight: 600;
+        }
+
+        .limited-offer .timer {
+            font-size: 20px;
+            font-weight: 800;
+            color: #d32f2f;
+        }
+
+        /* Recent Orders */
+        .recent-orders {
+            background: #f5f5f5;
+            padding: 30px 20px;
+            text-align: center;
+        }
+
+        .order-ticker {
+            overflow: hidden;
+            height: 40px;
+            position: relative;
+        }
+
+        .order-item {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            font-size: 14px;
+            color: #555;
+            animation: fadeSlide 4s infinite;
+        }
+
+        @keyframes fadeSlide {
+            0%, 20% { opacity: 1; transform: translateY(0); }
+            25%, 45% { opacity: 0; transform: translateY(-20px); }
+            50%, 70% { opacity: 1; transform: translateY(0); }
+            75%, 95% { opacity: 0; transform: translateY(20px); }
+            100% { opacity: 1; transform: translateY(0); }
+        }
+
+        .order-item .name {
+            font-weight: 700;
+            color: #2e7d32;
+        }
+
+        .order-item .time {
+            color: #999;
+            font-size: 12px;
+        }
+
+        /* Floating CTA */
+        .floating-cta {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(135deg, #d32f2f, #b71c1c);
+            padding: 12px 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 15px;
+            z-index: 999;
+            box-shadow: 0 -4px 20px rgba(0,0,0,0.2);
+        }
+
+        .floating-cta .price-info {
+            color: white;
+        }
+
+        .floating-cta .old {
+            text-decoration: line-through;
+            opacity: 0.7;
+            font-size: 14px;
+        }
+
+        .floating-cta .current {
+            font-size: 24px;
+            font-weight: 800;
+        }
+
+        .floating-cta .cta-btn {
+            background: #4caf50;
+            color: white;
+            padding: 12px 30px;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: 700;
+            font-family: 'Noto Sans Devanagari', sans-serif;
+            cursor: pointer;
+            animation: pulse-btn 1.5s infinite;
+        }
+
+        /* Exit Popup */
+        .popup-overlay {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0,0,0,0.7);
+            z-index: 10000;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .popup-overlay.active {
+            display: flex;
+        }
+
+        .popup-content {
+            background: white;
+            border-radius: 20px;
+            max-width: 500px;
+            width: 100%;
+            padding: 30px;
+            text-align: center;
+            position: relative;
+            animation: popIn 0.3s ease;
+        }
+
+        @keyframes popIn {
+            from { transform: scale(0.8); opacity: 0; }
+            to { transform: scale(1); opacity: 1; }
+        }
+
+        .popup-close {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            width: 30px;
+            height: 30px;
+            border: none;
+            background: #f5f5f5;
+            border-radius: 50%;
+            font-size: 18px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .popup-image {
+            max-width: 200px;
+            margin: 0 auto 20px;
+        }
+
+        .popup-image img {
+            width: 100%;
+            filter: drop-shadow(0 10px 20px rgba(0,0,0,0.15));
+        }
+
+        .popup-content h2 {
+            color: #d32f2f;
+            font-size: 24px;
+            font-weight: 800;
+            margin-bottom: 10px;
+        }
+
+        .popup-content p {
+            color: #666;
+            font-size: 15px;
+            margin-bottom: 20px;
+        }
+
+        .popup-offer {
+            background: #fff3e0;
+            border: 2px dashed #ff9800;
+            border-radius: 10px;
+            padding: 15px;
+            margin-bottom: 20px;
+        }
+
+        .popup-offer .discount {
+            font-size: 32px;
+            font-weight: 800;
+            color: #d32f2f;
+        }
+
+        .popup-form input {
+            width: 100%;
+            padding: 14px;
+            border: 2px solid #ddd;
+            border-radius: 10px;
+            font-size: 16px;
+            margin-bottom: 12px;
+            font-family: 'Noto Sans Devanagari', sans-serif;
+        }
+
+        .popup-form input:focus {
+            outline: none;
+            border-color: #4caf50;
+        }
+
+        .popup-submit {
+            width: 100%;
+            padding: 14px;
+            background: linear-gradient(135deg, #4caf50, #388e3c);
+            color: white;
+            border: none;
+            border-radius: 10px;
+            font-size: 16px;
+            font-weight: 700;
+            font-family: 'Noto Sans Devanagari', sans-serif;
+            cursor: pointer;
+        }
+
+        /* Success Message */
+        .success-message {
+            display: none;
+            text-align: center;
+            padding: 30px;
+        }
+
+        .success-message .check {
+            font-size: 60px;
+            color: #4caf50;
+        }
+
+        .success-message h3 {
+            color: #2e7d32;
+            font-size: 22px;
+            margin: 15px 0;
+        }
+
+        .success-message p {
+            color: #666;
+        }
+
+        /* Footer */
+        .footer {
+            background: #1a1a1a;
+            color: #888;
+            padding: 30px 20px 80px;
+            text-align: center;
+            font-size: 13px;
+        }
+
+        .footer a {
+            color: #4caf50;
+            text-decoration: none;
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            .hero h1 {
+                font-size: 24px;
+            }
+
+            .hero-subtitle {
+                font-size: 15px;
+            }
+
+            .hero-stat .number {
+                font-size: 28px;
+            }
+
+            .section-title {
+                font-size: 22px;
+            }
+
+            .testimonial-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .form-container {
+                padding: 25px 20px;
+            }
+
+            .new-price {
+                font-size: 36px;
+            }
+
+            .floating-cta {
+                flex-direction: column;
+                gap: 8px;
+                padding: 10px;
+            }
+
+            .proof-stats {
+                gap: 20px;
+            }
+        }
+
+        /* Animations */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s, transform 0.6s;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Visitor Counter */
+        .visitor-counter {
+            position: fixed;
+            top: 50%;
+            left: 10px;
+            background: rgba(0,0,0,0.7);
+            color: white;
+            padding: 8px 12px;
+            border-radius: 8px;
+            font-size: 11px;
+            z-index: 999;
+            transform: translateY(-50%);
+        }
+
+        .visitor-counter .dot {
+            width: 8px;
+            height: 8px;
+            background: #4caf50;
+            border-radius: 50%;
+            display: inline-block;
+            animation: blink 1s infinite;
+        }
+
+        @media (max-width: 600px) {
+            .visitor-counter {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top Urgency Bar -->
+    <div class="top-bar">
+        <span>⚠️</span> सावधान! सीमित समय के लिए ऑफर - जल्दी ऑर्डर करें! <span>⚠️</span>
+    </div>
+
+    <!-- Urgency Counter -->
+    <div class="urgency-bar">
+        🔥 अभी <span class="count" id="stockCount">17</span> बॉटल बची हैं - <span id="viewerCount">143</span> लोग देख रहे हैं
+    </div>
+
+    <!-- Visitor Counter (Side) -->
+    <div class="visitor-counter">
+        <span class="dot"></span> <span id="sideViewers">89</span> लोग अभी देख रहे हैं
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-badge">🏆 आयुर्वेदिक फॉर्मूला | 100% नेचुरल</div>
+            
+            <h1>
+                <span class="highlight">5 साल की एसिडिटी</span><br>
+                सिर्फ <span class="highlight">10 दिनों</span> में खत्म!<br>
+                गैस, कब्ज़, अपच का आयुर्वेदिक रामबाण
+            </h1>
+            
+            <p class="hero-subtitle">
+                पाचन वेदा गट बैलेंस - 50,000+ लोगों की भरोसेमंद पसंद<br>
+                बिना किसी साइड इफेक्ट के पेट की हर समस्या का इलाज
+            </p>
+
+            <div class="hero-image-container">
+                <img src="creative-5-social-proof.jpg" alt="Pachan Veda GutBalance" class="hero-product-img">
+                <div class="discount-badge">
+                    62%<br>
+                    <small>OFF</small>
+                </div>
+            </div>
+
+            <div class="hero-stats">
+                <div class="hero-stat">
+                    <div class="number">50K+</div>
+                    <div class="label">खुश ग्राहक</div>
+                </div>
+                <div class="hero-stat">
+                    <div class="number">97%</div>
+                    <div class="label">सफलता दर</div>
+                </div>
+                <div class="hero-stat">
+                    <div class="number">4.9★</div>
+                    <div class="label">रेटिंग</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Badges -->
+    <div class="trust-badges">
+        <div class="trust-badge">
+            <div class="trust-badge-icon">✓</div>
+            <span>100% आयुर्वेदिक</span>
+        </div>
+        <div class="trust-badge">
+            <div class="trust-badge-icon">✓</div>
+            <span>FSSAI प्रमाणित</span>
+        </div>
+        <div class="trust-badge">
+            <div class="trust-badge-icon">✓</div>
+            <span>कोई साइड इफेक्ट नहीं</span>
+        </div>
+        <div class="trust-badge">
+            <div class="trust-badge-icon">✓</div>
+            <span>COD उपलब्ध</span>
+        </div>
+    </div>
+
+    <!-- Fear Section -->
+    <section class="fear-section fade-in">
+        <h2>⚠️ सावधान! अगर आप ये लक्षण महसूस कर रहे हैं...</h2>
+        
+        <div class="fear-grid">
+            <div class="fear-card">
+                <div class="icon">😣</div>
+                <h3>पेट में जलन और खट्टी डकारें</h3>
+                <p>लगातार एसिडिटी से पेट की अंदरूनी दीवारें कमज़ोर हो रही हैं। देर करने से अल्सर हो सकता है।</p>
+            </div>
+            <div class="fear-card">
+                <div class="icon">😫</div>
+                <h3>गैस और पेट फूलना</h3>
+                <p>गैस की वजह से चेस्ट पेन, सिरदर्द और कमज़ोरी हो सकती है। ये गंभीर पेट की बीमारी का संकेत है।</p>
+            </div>
+            <div class="fear-card">
+                <div class="icon">😰</div>
+                <h3>पुरानी कब्ज़</h3>
+                <p>कब्ज़ से शरीर में टॉक्सिन्स जमा होते हैं, जिससे स्किन प्रॉब्लम, फैटिग और इम्यूनिटी कमज़ोर होती है।</p>
+            </div>
+            <div class="fear-card">
+                <div class="icon">😴</div>
+                <h3>खाने के बाद नींद और सुस्ती</h3>
+                <p>अपच की वजह से शरीर को सही पोषण नहीं मिल रहा। लंबे समय तक ये डाइजेस्टिव कैंसर का कारण बन सकता है।</p>
+            </div>
+        </div>
+
+        <div class="fear-warning">
+            🚨 डॉक्टरों की चेतावनी: 70% पेट की बीमारियाँ इलाज न करने से गंभीर हो जाती हैं! आज ही इलाज शुरू करें।
+        </div>
+    </section>
+
+    <!-- Solution Section -->
+    <section class="solution-section fade-in">
+        <h2 class="section-title">🌿 पाचन वेदा गट बैलेंस - आपका समाधान</h2>
+        <p class="section-subtitle">आयुर्वेद की शक्ति से तैयार, विज्ञान द्वारा प्रमाणित</p>
+
+        <div class="benefits-grid">
+            <div class="benefit-card">
+                <div class="benefit-icon">🔥</div>
+                <h3>एसिडिटी खत्म</h3>
+                <p>24 घंटे में राहत, 10 दिनों में पूरी तरह ठीक</p>
+            </div>
+            <div class="benefit-card">
+                <div class="benefit-icon">💨</div>
+                <h3>गैस से छुटकारा</h3>
+                <p>पेट की सूजन और गैस तुरंत कम</p>
+            </div>
+            <div class="benefit-card">
+                <div class="benefit-icon">🌱</div>
+                <h3>कब्ज़ दूर</h3>
+                <p>नेचुरल फाइबर से आसान पचन</p>
+            </div>
+            <div class="benefit-card">
+                <div class="benefit-icon">⚡</div>
+                <h3>एनर्जी बढ़े</h3>
+                <p>सही पचन से शरीर में ताज़गी</p>
+            </div>
+            <div class="benefit-card">
+                <div class="benefit-icon">🛡️</div>
+                <h3>इम्यूनिटी बढ़ाए</h3>
+                <p>स्वस्थ पेट = मज़बूत इम्यूनिटी</p>
+            </div>
+            <div class="benefit-card">
+                <div class="benefit-icon">✨</div>
+                <h3>वज़न कम करे</h3>
+                <p>बेहतर मेटाबॉलिज़्म से वज़न घटता है</p>
+            </div>
+        </div>
+
+        <img src="creative-5-social-proof.jpg" alt="Pachan Veda GutBalance Product" style="max-width: 250px; margin: 20px 0;">
+    </section>
+
+    <!-- How It Works -->
+    <section class="how-works fade-in">
+        <h2 class="section-title">कैसे काम करता है?</h2>
+        <p class="section-subtitle">3 आसान स्टेप्स में पूरी तरह से ठीक हों</p>
+
+        <div class="steps">
+            <div class="step">
+                <div class="step-number">1</div>
+                <h3>रोज़ सुबह लें</h3>
+                <p>गुनगुने पानी के साथ 1 चम्मच पाउडर लें</p>
+            </div>
+            <div class="step">
+                <div class="step-number">2</div>
+                <h3>पेट में जादू</h3>
+                <p>आयुर्वेदिक फॉर्मूला अंदर से काम शुरू करता है</p>
+            </div>
+            <div class="step">
+                <div class="step-number">3</div>
+                <h3>पूरी तरह ठीक</h3>
+                <p>10 दिनों में एसिडिटी, गैस, कब्ज़ खत्म!</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials fade-in">
+        <h2 class="section-title">50,000+ लोगों ने अपनी ज़िंदगी बदली!</h2>
+        <p class="section-subtitle">सच्चे अनुभव, सच्चे रिज़ल्ट</p>
+
+        <div class="testimonial-grid">
+            <div class="testimonial-card">
+                <div class="testimonial-header">
+                    <img src="ava1.webp" alt="Rajesh" class="testimonial-avatar">
+                    <div>
+                        <div class="testimonial-name">राजेश कुमार</div>
+                        <div class="testimonial-location">📍 जयपुर</div>
+                    </div>
+                </div>
+                <div class="testimonial-stars">★★★★★</div>
+                <p class="testimonial-text">"मैं पिछले 5 साल से एसिडिटी की दवा खा रहा था। डॉक्टर ने कहा ये ज़िंदगी भर रहेगा। लेकिन पाचन वेदा ने सिर्फ 8 दिनों में मेरी एसिडिटी खत्म कर दी!"</p>
+                <div class="testimonial-result">✅ 5 साल की एसिडिटी 10 दिनों में खत्म!</div>
+            </div>
+
+            <div class="testimonial-card">
+                <div class="testimonial-header">
+                    <img src="ava3.webp" alt="Priya" class="testimonial-avatar">
+                    <div>
+                        <div class="testimonial-name">प्रिया शर्मा</div>
+                        <div class="testimonial-location">📍 लखनऊ</div>
+                    </div>
+                </div>
+                <div class="testimonial-stars">★★★★★</div>
+                <p class="testimonial-text">"मेरी मम्मी को गैस की बहुत परेशानी थी। पाचन वेदा दिया तो 1 हफ्ते में ही आराम मिलने लगा। अब मम्मी बहुत खुश हैं। धन्यवाद!"</p>
+                <div class="testimonial-result">✅ माँ की गैस 1 हफ्ते में कम!</div>
+            </div>
+
+            <div class="testimonial-card">
+                <div class="testimonial-header">
+                    <img src="ava4.webp" alt="Amit" class="testimonial-avatar">
+                    <div>
+                        <div class="testimonial-name">अमित पटेल</div>
+                        <div class="testimonial-location">📍 अहमदाबाद</div>
+                    </div>
+                </div>
+                <div class="testimonial-stars">★★★★★</div>
+                <p class="testimonial-text">"3 साल से कब्ज़ की दवा ले रहा था। पाचन वेदा शुरू करने के बाद पहली बार नेचुरल तरीके से पेट साफ़ हुआ। अब रोज़ सुबह आराम से पेट साफ़ होता है।"</p>
+                <div class="testimonial-result">✅ 3 साल की कब्ज़ खत्म!</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Proof Stats -->
+    <section class="social-proof-banner fade-in">
+        <div class="proof-stats">
+            <div class="proof-stat">
+                <div class="count">50,000+</div>
+                <div class="label">खुश ग्राहक</div>
+            </div>
+            <div class="proof-stat">
+                <div class="count">97%</div>
+                <div class="label">सफलता दर</div>
+            </div>
+            <div class="proof-stat">
+                <div class="count">4.9/5</div>
+                <div class="label">रीटिंग</div>
+            </div>
+            <div class="proof-stat">
+                <div class="count">28</div>
+                <div class="label">राज्यों में उपलब्ध</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recent Orders Ticker -->
+    <section class="recent-orders">
+        <div class="order-ticker">
+            <div class="order-item" id="orderTicker">
+                <span class="name">🔥 राजेश से जयपुर</span> ने अभी ऑर्डर किया
+                <span class="time">- 2 मिनट पहले</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certificates -->
+    <section class="certificates fade-in">
+        <h2 class="section-title">प्रमाणित और सुरक्षित</h2>
+        <p class="section-subtitle">सरकारी प्रमाणपत्र और गुणवत्ता की गारंटी</p>
+
+        <div class="cert-grid">
+            <div class="cert-card">
+                <img src="sert.webp" alt="NAFDAC Certificate">
+                <h4>NAFDAC रजिस्ट्रेशन</h4>
+                <p>नाइजीरिया की फूड एंड ड्रग एडमिनिस्ट्रेशन द्वारा प्रमाणित</p>
+            </div>
+            <div class="cert-card">
+                <img src="pmjay.png" alt="PM-JAY" style="max-width: 120px; margin: 0 auto 15px;">
+                <h4>PM-JAY मान्यता</h4>
+                <p>प्रधानमंत्री जन आरोग्य योजना के तहत मान्य</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pre-Form Pricing -->
+    <section class="pre-form-section fade-in">
+        <h2>🎁 विशेष ऑफर - आज ही ऑर्डर करें!</h2>
+        <p style="color: #666; margin-bottom: 20px;">सीमित समय के लिए भारी छूट</p>
+        
+        <img src="creative-5-social-proof.jpg" alt="Pachan Veda" style="max-width: 200px; margin: 20px 0;">
+        
+        <div class="price-display">
+            <div class="old-price">₹2,629</div>
+            <div class="new-price">₹999</div>
+            <div class="save-badge">💰 आप बचा रहे हैं ₹1,630!</div>
+        </div>
+
+        <div class="guarantee">
+            <span class="guarantee-icon">🛡️</span>
+            <span>100% आयुर्वेदिक | कोई साइड इफेक्ट नहीं | COD उपलब्ध</span>
+        </div>
+    </section>
+
+    <!-- Lead Form Section -->
+    <section class="lead-form-section fade-in" id="orderForm">
+        <div class="form-container">
+            <h2>🎯 अभी ऑर्डर करें!</h2>
+            <p class="form-subtitle">फॉर्म भरें, हम आपको कॉल करेंगे</p>
+
+            <form id="leadForm" action="https://script.google.com/macros/s/YOUR_GOOGLE_APPS_SCRIPT_ID/exec" method="POST">
+                <div class="form-group">
+                    <label>आपका नाम *</label>
+                    <input type="text" name="name" placeholder="अपना नाम लिखें" required>
+                </div>
+                
+                <div class="form-group">
+                    <label>मोबाइल नंबर *</label>
+                    <input type="tel" name="phone" placeholder="10 अंकों का नंबर" pattern="[0-9]{10}" required>
+                </div>
+
+                <div class="form-group">
+                    <label>समस्या चुनें *</label>
+                    <input type="text" name="problem" placeholder="जैसे: एसिडिटी, गैस, कब्ज़" required>
+                </div>
+
+                <div class="form-group">
+                    <label>पता (ऑर्डर डिलीवरी के लिए)</label>
+                    <input type="text" name="address" placeholder="शहर, राज्य">
+                </div>
+
+                <button type="submit" class="submit-btn">
+                    🛒 अभी ऑर्डर करें - ₹999
+                </button>
+            </form>
+
+            <div class="form-trust">
+                <svg viewBox="0 0 24 24" fill="none" stroke="#4caf50" stroke-width="2">
+                    <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                    <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                </svg>
+                <span>आपकी जानकारी 100% सुरक्षित है</span>
+            </div>
+
+            <div class="limited-offer">
+                ⏰ यह ऑफर खत्म होने वाला है!<br>
+                <span class="timer" id="offerTimer">14:59</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>© 2025 Veda Vital Herbal. सर्वाधिकार सुरक्षित।</p>
+        <p style="margin-top: 10px;">यह प्रोडक्ट आयुर्वेदिक फॉर्मूले पर आधारित है। रिज़ल्ट व्यक्तिगत हो सकते हैं।</p>
+        <p style="margin-top: 10px;">
+            <a href="#">प्राइवेसी पॉलिसी</a> | 
+            <a href="#">रिफंड पॉलिसी</a> | 
+            <a href="#">संपर्क करें</a>
+        </p>
+    </footer>
+
+    <!-- Floating CTA -->
+    <div class="floating-cta">
+        <div class="price-info">
+            <div class="old">₹2,629</div>
+            <div class="current">₹999</div>
+        </div>
+        <button class="cta-btn" onclick="document.getElementById('orderForm').scrollIntoView({behavior: 'smooth'})">
+            अभी ऑर्डर करें →
+        </button>
+    </div>
+
+    <!-- Exit Popup -->
+    <div class="popup-overlay" id="exitPopup">
+        <div class="popup-content">
+            <button class="popup-close" onclick="closePopup()">✕</button>
+            
+            <div class="popup-image">
+                <img src="creative-5-social-proof.jpg" alt="Pachan Veda">
+            </div>
+            
+            <h2>रुकिए! आपका ऑफर जा रहा है!</h2>
+            <p>आप ₹1,630 की बचत छोड़कर जा रहे हैं</p>
+            
+            <div class="popup-offer">
+                <div class="discount">अतिरिक्त 5% छूट!</div>
+                <p style="margin: 5px 0 0; font-size: 14px;">अभी नंबर छोड़ें, विशेष ऑफर पाएं</p>
+            </div>
+
+            <form class="popup-form" id="popupForm">
+                <input type="text" name="name" placeholder="आपका नाम" required>
+                <input type="tel" name="phone" placeholder="मोबाइल नंबर" pattern="[0-9]{10}" required>
+                <button type="submit" class="popup-submit">
+                    ✅ मुझे ऑफर चाहिए!
+                </button>
+            </form>
+
+            <p style="margin-top: 15px; font-size: 12px; color: #999;">
+                ⚠️ यह ऑफर सिर्फ 2 मिनट के लिए वैध है
+            </p>
+        </div>
+    </div>
+
+    <!-- Success Message (Hidden by default) -->
+    <div class="success-message" id="successMessage">
+        <div class="check">✅</div>
+        <h3>धन्यवाद! आपका ऑर्डर रजिस्टर हो गया</h3>
+        <p>हमारी टीम जल्द आपको कॉल करेगी।</p>
+    </div>
+
+    <script>
+        // Google Apps Script Web App URL - Replace with your own
+        const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/YOUR_GOOGLE_APPS_SCRIPT_ID/exec';
+
+        // Exit Popup Logic
+        let popupShown = false;
+        let exitIntentTriggered = false;
+
+        document.addEventListener('mouseleave', function(e) {
+            if (e.clientY < 0 && !popupShown) {
+                showExitPopup();
+            }
+        });
+
+        // Also show on back button / beforeunload
+        window.addEventListener('beforeunload', function(e) {
+            if (!popupShown && !exitIntentTriggered) {
+                e.preventDefault();
+                e.returnValue = '';
+                showExitPopup();
+                exitIntentTriggered = true;
+            }
+        });
+
+        function showExitPopup() {
+            popupShown = true;
+            document.getElementById('exitPopup').classList.add('active');
+        }
+
+        function closePopup() {
+            document.getElementById('exitPopup').classList.remove('active');
+        }
+
+        // Popup Form Submit
+        document.getElementById('popupForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const formData = new FormData(this);
+            formData.append('source', 'exit_popup');
+            formData.append('timestamp', new Date().toISOString());
+            
+            fetch(GOOGLE_SCRIPT_URL, {
+                method: 'POST',
+                body: formData,
+                mode: 'no-cors'
+            }).then(() => {
+                this.innerHTML = '<div style="padding: 20px;"><div style="font-size: 50px;">✅</div><h3 style="color: #4caf50; margin: 15px 0;">शुक्रिया!</h3><p>हम जल्द आपको कॉल करेंगे।</p></div>';
+                setTimeout(() => closePopup(), 3000);
+            });
+        });
+
+        // Main Form Submit
+        document.getElementById('leadForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const formData = new FormData(this);
+            formData.append('source', 'main_form');
+            formData.append('timestamp', new Date().toISOString());
+            
+            const btn = this.querySelector('.submit-btn');
+            btn.textContent = '⏳ सबमिट हो रहा है...';
+            btn.disabled = true;
+            
+            fetch(GOOGLE_SCRIPT_URL, {
+                method: 'POST',
+                body: formData,
+                mode: 'no-cors'
+            }).then(() => {
+                document.getElementById('orderForm').style.display = 'none';
+                document.getElementById('successMessage').style.display = 'block';
+                document.getElementById('successMessage').scrollIntoView({behavior: 'smooth'});
+            }).catch(() => {
+                btn.textContent = '🛒 अभी ऑर्डर करें - ₹999';
+                btn.disabled = false;
+                alert('कृपया फिर से कोशिश करें');
+            });
+        });
+
+        // Countdown Timer
+        let timerMinutes = 14;
+        let timerSeconds = 59;
+
+        function updateTimer() {
+            if (timerSeconds === 0) {
+                if (timerMinutes === 0) {
+                    timerMinutes = 14;
+                    timerSeconds = 59;
+                } else {
+                    timerMinutes--;
+                    timerSeconds = 59;
+                }
+            } else {
+                timerSeconds--;
+            }
+            
+            const display = document.getElementById('offerTimer');
+            display.textContent = `${timerMinutes.toString().padStart(2, '0')}:${timerSeconds.toString().padStart(2, '0')}`;
+        }
+
+        setInterval(updateTimer, 1000);
+
+        // Fake Viewer Counter
+        function updateViewers() {
+            const base = 130;
+            const variation = Math.floor(Math.random() * 30);
+            document.getElementById('viewerCount').textContent = base + variation;
+            document.getElementById('sideViewers').textContent = 80 + Math.floor(Math.random() * 20);
+        }
+
+        setInterval(updateViewers, 5000);
+
+        // Fake Stock Counter
+        function updateStock() {
+            const stockEl = document.getElementById('stockCount');
+            let current = parseInt(stockEl.textContent);
+            if (current > 5) {
+                current -= Math.random() > 0.7 ? 1 : 0;
+                stockEl.textContent = current;
+            }
+        }
+
+        setInterval(updateStock, 15000);
+
+        // Order Ticker
+        const orders = [
+            { name: 'राजेश से जयपुर', time: '2 मिनट पहले' },
+            { name: 'प्रिया से लखनऊ', time: '5 मिनट पहले' },
+            { name: 'अमित से अहमदाबाद', time: '8 मिनट पहले' },
+            { name: 'सुनील से दिल्ली', time: '12 मिनट पहले' },
+            { name: 'गीता से पटना', time: '15 मिनट पहले' },
+            { name: 'विकास से मुंबई', time: '18 मिनट पहले' },
+            { name: 'नेहा से हैदराबाद', time: '22 मिनट पहले' },
+            { name: 'मोहन से कोलकाता', time: '25 मिनट पहले' },
+        ];
+
+        let orderIndex = 0;
+        function updateOrderTicker() {
+            const ticker = document.getElementById('orderTicker');
+            const order = orders[orderIndex];
+            ticker.innerHTML = `<span class="name">🔥 ${order.name}</span> ने अभी ऑर्डर किया <span class="time">- ${order.time}</span>`;
+            orderIndex = (orderIndex + 1) % orders.length;
+        }
+
+        setInterval(updateOrderTicker, 4000);
+
+        // Scroll Animations
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+        // Time-based urgency (morning/evening specific messages)
+        const hour = new Date().getHours();
+        if (hour >= 18 || hour < 6) {
+            document.querySelector('.top-bar').innerHTML = '<span>🌙</span> नाइट ऑफर! रात के समय ऑर्डर करने पर एक्स्ट्रा छूट <span>🌙</span>';
+        }
+    </script>
+
+</body>
+</html>
